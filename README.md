@@ -1,6 +1,6 @@
 # AI Speech Evaluation Portfolio
 
-I compared 2 pairs of text-to-speech (TTS) samples (4 samples) that I generated myself, scored each pair against the same criteria, and wrote down why I picked one sample over the other.
+I compared 2 pairs of text-to-speech (TTS) samples (4 samples) that I generated myself against the same criteria, and wrote down why I picked one sample over the other.
 
 All audio samples were created for this project. No company materials or internal task recordings were used.
 
@@ -16,7 +16,7 @@ Two TTS samples of the same text can sound different in naturalness, pronunciati
 
 ### Rubric
 
-This is the rubric I use to score a sample. Each criterion gets a score from 1 to 5. The rubric is the scoring guide; the scores for a sample go in the rationale format below.
+This rubric is the framework I listen against. The 1, 3, and 5 anchors describe what weak, mixed, and strong samples sound like. The example results below are qualitative comparisons; I did not record numeric scores for these practice samples, so none are shown.
 
 | Criterion | What I listen for | 1 | 3 | 5 |
 |---|---|---|---|---|
@@ -32,14 +32,14 @@ For each pair I write the rationale in this format:
 ```text
 Pair: [example name]
 Better sample: [A or B]
-Naturalness: A [1-5], B [1-5] — [what I heard]
-Pronunciation: A [1-5], B [1-5] — [what I heard]
-Audio quality: A [1-5], B [1-5] — [what I heard]
-Contextual fit: A [1-5], B [1-5] — [what I heard]
+Naturalness: [what I heard in A vs B]
+Pronunciation: [what I heard in A vs B]
+Audio quality: [what I heard in A vs B]
+Contextual fit: [what I heard in A vs B]
 Reason: [one or two sentences naming the deciding difference]
 ```
 
-## Results
+## Results (qualitative)
 
 ### Example 1: Professional Meeting
 
@@ -89,6 +89,6 @@ What I heard:
 - Audacity
 - GitHub
 
-## Author
+## Contact
 
-Fajar Irianto
+Fajar Irianto — GitHub: https://github.com/FajarIrnt | LinkedIn: https://www.linkedin.com/in/fajar-irianto-1a790a349
