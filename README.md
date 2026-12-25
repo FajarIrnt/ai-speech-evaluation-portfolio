@@ -11,83 +11,97 @@ Two TTS samples of the same text can sound different in naturalness, pronunciati
 ## Method
 
 1. Generated two TTS samples from the same text for each example.
-2. Listened to both samples and compared them criterion by criterion.
-3. Picked the better sample and wrote the reason.
+2. Listened to each sample in full.
+3. Compared both samples against the rubric below.
+4. Picked the better sample and wrote the reason.
 
 ### Rubric
 
 This rubric is the framework I listen against. The 1, 3, and 5 anchors describe what weak, mixed, and strong samples sound like. The example results below are qualitative comparisons; I did not record numeric scores for these practice samples, so none are shown.
 
-| Criterion | What I listen for | 1 | 3 | 5 |
-|---|---|---|---|---|
-| Naturalness | Pacing, pauses, and intonation sound like a person speaking | Flat or robotic pacing, pauses in wrong places | Mostly natural, some stiff phrases | Natural pacing and intonation throughout |
-| Pronunciation | Words are said correctly and clearly | Words mispronounced or unclear | Most words clear, a few errors | Every word clear and correct |
-| Audio quality | Noise, distortion, and volume problems | Heavy noise or distortion | Minor noise, speech still clear | Clean audio, no audible defects |
-| Contextual fit | Tone and emotion match the text and situation | Tone does not match the situation | Tone partly matches | Tone matches the situation throughout |
+| Criterion | 1 | 3 | 5 |
+|---|---|---|---|
+| Naturalness | Robotic and flat | Mostly natural, with some unnatural pacing | Human-like flow and emotion |
+| Pronunciation | Mispronounced words, hard to follow | Some unclear words | Clear and correct pronunciation |
+| Audio quality | Noticeable glitches, noise, or artifacts | Minor glitches that do not block understanding | Clean audio, no glitches |
+| Contextual fit | Tone does not match the text | Tone partly matches the text | Tone and emotion match the text |
 
 ### Rationale Format
 
-For each pair I write the rationale in this format:
+For each pair, I write:
 
 ```text
-Pair: [example name]
-Better sample: [A or B]
+Pair: [text being read]
 Naturalness: [what I heard in A vs B]
 Pronunciation: [what I heard in A vs B]
 Audio quality: [what I heard in A vs B]
 Contextual fit: [what I heard in A vs B]
-Reason: [one or two sentences naming the deciding difference]
+Better sample: [A or B]
+Reason: [why]
 ```
 
 ## Results (qualitative)
 
-### Example 1: Professional Meeting
+These 2 pairs (4 samples) are all the samples in this repository, stored in the `samples/` folder as `voice_a.mp3`, `voice_b.mp3`, `voice_c.mp3`, and `voice_d.mp3`.
 
-Test text:
+### What this work shows
 
-> Good morning! Thank you for joining today's meeting. I'll explain the three main points, then we can discuss the next steps.
+- Pairwise comparison: two samples of the same text, listened to in full, with one picked as better.
+- Rubric with 4 criteria and 1–5 anchors used as the listening framework, keeping naturalness, pronunciation, audio quality, and contextual fit separate instead of one overall impression.
+- Written rationale for each decision, so another reviewer can check the reason against the audio.
+- Stated limit: the public samples are in English, while my paid evaluation work is in Indonesian (see Limitations).
 
-- **Sample A:** [Listen to Sample A](samples/example-01/sample-a.mp3)
-- **Sample B:** [Listen to Sample B](samples/example-01/sample-b.mp3)
+<details open>
+<summary>Example 1 — customer-service text (2 samples)</summary>
 
-What I heard:
+Text:
 
-- Sample A sounded more natural, with a clear and steady speaking pace.
-- Sample B sounded slower and more robotic, which made it less engaging.
-- Both samples were understandable and did not have major pronunciation errors.
-- Sample A fit the professional meeting context better.
+> Thank you for calling our customer service. Please listen carefully because the following announcement contains three main points.
 
-**Better sample: A.** Sample A sounded more natural and fit the professional meeting context better.
-
-### Example 2: Customer Service Response
-
-Test text:
-
-> I'm sorry for the inconvenience. I understand your concern, and I'll help you resolve this issue as quickly as possible.
-
-- **Sample A:** [Listen to Sample A](samples/example-02/sample-a.mp3)
-- **Sample B:** [Listen to Sample B](samples/example-02/sample-b.mp3)
+- Sample A: [voice_a.mp3](samples/voice_a.mp3)
+- Sample B: [voice_b.mp3](samples/voice_b.mp3)
 
 What I heard:
 
-- Sample A sounded clear, friendly, and professional.
-- Sample B sounded flatter and less emotionally appropriate for an apology.
-- Both samples were understandable and had acceptable pronunciation.
-- Sample A matched the customer service context better.
+- Sample A: The voice is clear and natural. The pacing is steady, and the delivery sounds appropriate for a customer-service announcement.
+- Sample B: The voice sounds more robotic. The pacing is too fast in some places, which makes it harder to follow.
 
-**Better sample: A.** Sample A sounded clearer and matched the customer service context better.
+Better sample: A
+
+Reason: Sample A has better clarity, pacing, and naturalness.
+
+</details>
+
+<details>
+<summary>Example 2 — daily conversation text (2 samples)</summary>
+
+Text:
+
+> Hey, are you ready to go out for lunch today? I found a new place nearby that we should try.
+
+- Sample A: [voice_c.mp3](samples/voice_c.mp3)
+- Sample B: [voice_d.mp3](samples/voice_d.mp3)
+
+What I heard:
+
+- Sample A: The voice sounds friendly and conversational. The tone matches casual speech.
+- Sample B: The voice is flatter and less engaging. It does not sound as natural for daily conversation.
+
+Better sample: A
+
+Reason: Sample A has a more natural tone and better contextual fit for casual conversation.
+
+</details>
 
 ## Limitations
 
-- This is a small practice project: 2 pairs, 4 samples. It shows how I compare samples and write reasons. It does not measure any TTS system.
-- The samples use English text that I generated myself. My paid evaluation work is Indonesian TTS.
-- I compared and checked the samples myself, so there was no second evaluator to compare against.
+- These are personal practice examples: 2 pairs, 4 samples, generated by me. They show how I compare samples and write reasons. They are not a benchmark.
+- I compared and checked the samples myself. There was no second reviewer and no measured agreement score.
+- The public examples in this repository are in English. My paid evaluation work at Outlier is in Indonesian. I do not publish company materials or internal task recordings.
 
 ## Tools
 
-- TTSMaker
-- Audacity
-- GitHub
+Text-to-speech generators, audio player, written rubric.
 
 ## Contact
 
