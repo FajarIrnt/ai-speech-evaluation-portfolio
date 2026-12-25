@@ -52,44 +52,44 @@ These 2 pairs (4 samples) are all the samples in this repository, stored in the 
 - Stated limit: the public samples are in English, while my paid evaluation work is in Indonesian (see Limitations).
 
 <details open>
-<summary>Example 1 — customer-service text (2 samples)</summary>
+<summary>Example 1 — Professional Meeting Context (2 samples)</summary>
 
 Text:
 
-> Thank you for calling our customer service. Please listen carefully because the following announcement contains three main points.
+> Good morning. Thank you for joining today's meeting. I'll explain the three main points, then we can discuss the next steps together.
 
 - Sample A: [voice_a.mp3](samples/voice_a.mp3)
 - Sample B: [voice_b.mp3](samples/voice_b.mp3)
 
 What I heard:
 
-- Sample A: The voice is clear and natural. The pacing is steady, and the delivery sounds appropriate for a customer-service announcement.
-- Sample B: The voice sounds more robotic. The pacing is too fast in some places, which makes it harder to follow.
+- Sample A: Very natural with clear pacing and a professional tone. This works well for a business meeting introduction.
+- Sample B: Also clear, but the intonation feels more artificial and less dynamic.
 
 Better sample: A
 
-Reason: Sample A has better clarity, pacing, and naturalness.
+Reason: Sample A sounds more natural and human, with better intonation for professional contexts.
 
 </details>
 
 <details>
-<summary>Example 2 — daily conversation text (2 samples)</summary>
+<summary>Example 2 — Appointment Reminder Context (2 samples)</summary>
 
 Text:
 
-> Hey, are you ready to go out for lunch today? I found a new place nearby that we should try.
+> This is a reminder about your appointment tomorrow at 3 PM. Please make sure to arrive ten minutes early and bring your ID.
 
-- Sample A: [voice_c.mp3](samples/voice_c.mp3)
-- Sample B: [voice_d.mp3](samples/voice_d.mp3)
+- Sample C: [voice_c.mp3](samples/voice_c.mp3)
+- Sample D: [voice_d.mp3](samples/voice_d.mp3)
 
 What I heard:
 
-- Sample A: The voice sounds friendly and conversational. The tone matches casual speech.
-- Sample B: The voice is flatter and less engaging. It does not sound as natural for daily conversation.
+- Sample C: Clear and steady, with a more formal tone suitable for appointment reminders.
+- Sample D: Friendly and conversational, making it feel more personal and less robotic.
 
-Better sample: A
+Better sample: D
 
-Reason: Sample A has a more natural tone and better contextual fit for casual conversation.
+Reason: Sample D's friendly and conversational tone fits appointment reminders, making it feel more personal.
 
 </details>
 
