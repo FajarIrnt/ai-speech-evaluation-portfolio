@@ -81,7 +81,7 @@ What I heard:
 
 - This is a small practice project: 2 pairs, 4 samples. It shows how I compare samples and write reasons. It does not measure any TTS system.
 - The samples use English text that I generated myself. My paid evaluation work is Indonesian TTS.
-- I scored and checked the samples myself, so there was no second evaluator to compare against.
+- I compared and checked the samples myself, so there was no second evaluator to compare against.
 
 ## Tools
 
