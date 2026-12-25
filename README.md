@@ -1,112 +1,94 @@
-# AI-Generated Speech Evaluation
+# AI Speech Evaluation Portfolio
 
-## Project Overview
+I compared 2 pairs of text-to-speech (TTS) samples (4 samples) that I generated myself, scored each pair against the same criteria, and wrote down why I picked one sample over the other.
 
-This personal portfolio project compares two pairs of self-generated text-to-speech (TTS) audio samples using the same English text for each pair.
+All audio samples were created for this project. No company materials or internal task recordings were used.
 
-The objective is to assess audio quality, naturalness, pronunciation, and contextual appropriateness through structured listening and comparative evaluation.
+## Problem / Task
 
-All audio samples were created specifically for this project. No confidential company materials or internal task recordings were used.
+Two TTS samples of the same text can sound different in naturalness, pronunciation, and tone. The task was to listen to both samples, compare them against fixed criteria, pick the better one, and write a reason that another reviewer can check.
 
-## Example 1: Professional Meeting
+## Method
 
-### Test Text
+1. Generated two TTS samples from the same text for each example.
+2. Listened to both samples and compared them criterion by criterion.
+3. Picked the better sample and wrote the reason.
 
-> Good morning! Thank you for joining today's meeting. I'll explain the three main points, then we can discuss the next steps together.
+### Rubric
 
-### Evaluation Method
+This is the rubric I use to score a sample. Each criterion gets a score from 1 to 5. The rubric is the scoring guide; the scores for a sample go in the rationale format below.
 
-Both audio samples were evaluated using the same criteria:
+| Criterion | What I listen for | 1 | 3 | 5 |
+|---|---|---|---|---|
+| Naturalness | Pacing, pauses, and intonation sound like a person speaking | Flat or robotic pacing, pauses in wrong places | Mostly natural, some stiff phrases | Natural pacing and intonation throughout |
+| Pronunciation | Words are said correctly and clearly | Words mispronounced or unclear | Most words clear, a few errors | Every word clear and correct |
+| Audio quality | Noise, distortion, and volume problems | Heavy noise or distortion | Minor noise, speech still clear | Clean audio, no audible defects |
+| Contextual fit | Tone and emotion match the text and situation | Tone does not match the situation | Tone partly matches | Tone matches the situation throughout |
 
-| Criterion | Description |
-|---|---|
-| Audio Quality | Clarity and overall sound quality |
-| Naturalness | Natural-sounding speech and intonation |
-| Pronunciation | Clarity and correctness of spoken words |
-| Contextual Appropriateness | Suitability for a professional meeting |
+### Rationale Format
 
-Each sample was listened to and compared directly. No human reference audio was used.
+For each pair I write the rationale in this format:
 
-### Audio Samples
+```text
+Pair: [example name]
+Better sample: [A or B]
+Naturalness: A [1-5], B [1-5] — [what I heard]
+Pronunciation: A [1-5], B [1-5] — [what I heard]
+Audio quality: A [1-5], B [1-5] — [what I heard]
+Contextual fit: A [1-5], B [1-5] — [what I heard]
+Reason: [one or two sentences naming the deciding difference]
+```
 
-[Listen to Voice A](samples/voice_a.mp3)
+## Results
 
-[Listen to Voice B](samples/voice_b.mp3)
+### Example 1: Professional Meeting
 
-### Evaluation Results
+Test text:
 
-| Criterion | Audio A | Audio B |
-|---|---|---|
-| Audio Quality | Good | Good |
-| Naturalness | Good | Good |
-| Pronunciation | Clear and correct | Clear and correct |
-| Contextual Appropriateness | Appropriate | Appropriate |
+> Good morning! Thank you for joining today's meeting. I'll explain the three main points, then we can discuss the next steps.
 
-### Observations
+- **Sample A:** [Listen to Sample A](samples/example-01/sample-a.mp3)
+- **Sample B:** [Listen to Sample B](samples/example-01/sample-b.mp3)
 
-- Both samples had clear audio with no noticeable quality issues.
-- Both samples sounded natural.
-- Pronunciation was clear and correct in both samples.
-- Both samples were appropriate for a professional meeting context.
-- Neither sample was clearly preferred overall.
+What I heard:
 
-### Conclusion
+- Sample A sounded more natural, with a clear and steady speaking pace.
+- Sample B sounded slower and more robotic, which made it less engaging.
+- Both samples were understandable and did not have major pronunciation errors.
+- Sample A fit the professional meeting context better.
 
-Both TTS samples performed similarly across the evaluated criteria. Neither sample was clearly preferred overall.
+**Better sample: A.** Sample A sounded more natural and fit the professional meeting context better.
 
-## Example 2: Appointment Reminder
+### Example 2: Customer Service Response
 
-### Test Text
+Test text:
 
-> Hello, your appointment is scheduled for Friday at 10 a.m. Please arrive 15 minutes early and bring your identification card.
+> I'm sorry for the inconvenience. I understand your concern, and I'll help you resolve this issue as quickly as possible.
 
-### Evaluation Method
+- **Sample A:** [Listen to Sample A](samples/example-02/sample-a.mp3)
+- **Sample B:** [Listen to Sample B](samples/example-02/sample-b.mp3)
 
-Both audio samples were evaluated using the same criteria: audio quality, naturalness, pronunciation, and contextual appropriateness.
+What I heard:
 
-### Audio Samples
+- Sample A sounded clear, friendly, and professional.
+- Sample B sounded flatter and less emotionally appropriate for an apology.
+- Both samples were understandable and had acceptable pronunciation.
+- Sample A matched the customer service context better.
 
-[Listen to Voice C](samples/voice_c.mp3)
+**Better sample: A.** Sample A sounded clearer and matched the customer service context better.
 
-[Listen to Voice D](samples/voice_d.mp3)
+## Limitations
 
-### Evaluation Results
-
-| Criterion | Audio C | Audio D |
-|---|---|---|
-| Audio Quality | Audio quality issues noticed | Clear audio with no noticeable noise |
-| Naturalness | Good | Good |
-| Pronunciation | Clear and correct | Clear and correct |
-| Contextual Appropriateness | Appropriate | Appropriate |
-
-### Observations
-
-- Both samples sounded natural.
-- Pronunciation was clear and correct in both samples.
-- Both samples were appropriate for the appointment reminder text.
-- Audio D sounded clearer and had no noticeable noise.
-
-### Conclusion
-
-Audio D was preferred because it sounded clearer and had no noticeable noise. Both samples performed well in naturalness, pronunciation, and contextual appropriateness.
-
-## Skills Demonstrated
-
-- AI-Generated Speech Evaluation
-- Text-to-Speech Quality Assessment
-- Audio Quality Assessment
-- Pronunciation Evaluation
-- Naturalness Assessment
-- Contextual Appropriateness Assessment
-- Guideline-Based Evaluation
-- Comparative Quality Analysis
-- Evidence-Based Reporting
+- This is a small practice project: 2 pairs, 4 samples. It shows how I compare samples and write reasons. It does not measure any TTS system.
+- The samples use English text that I generated myself. My paid evaluation work is Indonesian TTS.
+- I scored and checked the samples myself, so there was no second evaluator to compare against.
 
 ## Tools
 
 - TTSMaker
 - Audacity
+- GitHub
 
-## Project Scope
+## Author
 
-This is an independent portfolio project using self-generated TTS audio samples. It does not contain confidential company materials or internal task recordings and does not represent an official company evaluation or endorsement.
+Fajar Irianto
