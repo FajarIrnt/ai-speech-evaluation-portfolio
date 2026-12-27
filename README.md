@@ -64,7 +64,7 @@ Text:
 What I heard:
 
 - Sample A: Very natural with clear pacing and a professional tone. This works well for a business meeting introduction.
-- Sample B: Also clear, but the intonation feels more artificial and flatter, with little pitch movement.
+- Sample B: Also clear, but the intonation feels more artificial and less dynamic.
 
 Better sample: A
 
