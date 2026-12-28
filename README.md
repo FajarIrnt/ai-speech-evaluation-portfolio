@@ -1,6 +1,6 @@
 # AI Speech Evaluation Portfolio
 
-I compared 2 pairs of text-to-speech (TTS) samples (4 samples) that I generated myself against the same criteria, and wrote down why I picked one sample over the other.
+I compared 2 pairs of text-to-speech (TTS) samples (4 samples) that I generated myself against the same criteria, and wrote down what I heard.
 
 All audio samples were created for this project. No company materials or internal task recordings were used.
 
