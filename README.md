@@ -56,19 +56,29 @@ These 2 pairs (4 samples) are all the samples in this repository, stored in the 
 
 Text:
 
-> Good morning. Thank you for joining today's meeting. I'll explain the three main points, then we can discuss the next steps together.
+> Good morning! Thank you for joining today's meeting. I'll explain the three main points, then we can discuss the next steps together.
 
 - Sample A: [voice_a.mp3](samples/voice_a.mp3)
 - Sample B: [voice_b.mp3](samples/voice_b.mp3)
 
-What I heard:
+Evaluation Results:
 
-- Sample A: Very natural with clear pacing and a professional tone. This works well for a business meeting introduction.
-- Sample B: Also clear, but the intonation feels more artificial and flatter, with little pitch movement.
+| Criterion | Audio A | Audio B |
+|---|---|---|
+| Audio Quality | Good | Good |
+| Naturalness | Good | Good |
+| Pronunciation | Clear and correct | Clear and correct |
+| Contextual Appropriateness | Appropriate | Appropriate |
 
-Better sample: A
+Observations:
 
-Reason: Sample A sounds more natural and human, with better intonation for professional contexts.
+- Both samples had clear audio with no noticeable quality issues.
+- Both samples sounded natural.
+- Pronunciation was clear and correct in both samples.
+- Both samples were appropriate for a professional meeting context.
+- Neither sample was clearly preferred overall.
+
+Conclusion: Both TTS samples performed similarly across the evaluated criteria. Neither sample was clearly preferred overall.
 
 </details>
 
@@ -77,19 +87,28 @@ Reason: Sample A sounds more natural and human, with better intonation for profe
 
 Text:
 
-> This is a reminder about your appointment tomorrow at 3 PM. Please make sure to arrive ten minutes early and bring your ID.
+> Hello, your appointment is scheduled for Friday at 10 a.m. Please arrive 15 minutes early and bring your identification card.
 
 - Sample C: [voice_c.mp3](samples/voice_c.mp3)
 - Sample D: [voice_d.mp3](samples/voice_d.mp3)
 
-What I heard:
+Evaluation Results:
 
-- Sample C: Clear and steady, with a more formal tone suitable for appointment reminders.
-- Sample D: Friendly and conversational, making it feel more personal and less robotic.
+| Criterion | Audio C | Audio D |
+|---|---|---|
+| Audio Quality | Audio quality issues noticed | Clear audio with no noticeable noise |
+| Naturalness | Good | Good |
+| Pronunciation | Clear and correct | Clear and correct |
+| Contextual Appropriateness | Appropriate | Appropriate |
 
-Better sample: D
+Observations:
 
-Reason: Sample D's friendly and conversational tone fits appointment reminders, making it feel more personal.
+- Both samples sounded natural.
+- Pronunciation was clear and correct in both samples.
+- Both samples were appropriate for the appointment reminder text.
+- Audio D sounded clearer and had no noticeable noise.
+
+Conclusion: Audio D was preferred because it sounded clearer and had no noticeable noise. Both samples performed well in naturalness, pronunciation, and contextual appropriateness.
 
 </details>
 
