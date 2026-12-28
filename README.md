@@ -6,14 +6,14 @@ All audio samples were created for this project. No company materials or interna
 
 ## Problem / Task
 
-Two TTS samples of the same text can sound different in naturalness, pronunciation, and tone. The task was to listen to both samples, compare them against fixed criteria, pick the better one, and write a reason that another reviewer can check.
+Two TTS samples of the same text can sound different in naturalness, pronunciation, and tone. The task was to listen to both samples, compare them against fixed criteria, and write down what I heard so another reviewer can check it.
 
 ## Method
 
 1. Generated two TTS samples from the same text for each example.
 2. Listened to each sample in full.
 3. Compared both samples against the rubric below.
-4. Picked the better sample and wrote the reason.
+4. Compared the samples in each pair and wrote down what I heard.
 
 ### Rubric
 
@@ -24,7 +24,7 @@ This rubric is the framework I listen against. The 1, 3, and 5 anchors describe 
 | Naturalness | Robotic and flat | Mostly natural, with some unnatural pacing | Human-like flow and emotion |
 | Pronunciation | Mispronounced words, hard to follow | Some unclear words | Clear and correct pronunciation |
 | Audio quality | Noticeable glitches, noise, or artifacts | Minor glitches that do not block understanding | Clean audio, no glitches |
-| Contextual fit | Tone does not match the text | Tone partly matches the text | Tone and emotion match the text |
+| Contextual appropriateness | Tone does not match the text | Tone partly matches the text | Tone and emotion match the text |
 
 ### Rationale Format
 
@@ -35,9 +35,9 @@ Pair: [text being read]
 Naturalness: [what I heard in A vs B]
 Pronunciation: [what I heard in A vs B]
 Audio quality: [what I heard in A vs B]
-Contextual fit: [what I heard in A vs B]
-Better sample: [A or B]
-Reason: [why]
+Contextual appropriateness: [what I heard in A vs B]
+Conclusion: [which sample was preferred, or neither]
+Reason: [what I heard]
 ```
 
 ## Results (qualitative)
@@ -46,9 +46,9 @@ These 2 pairs (4 samples) are all the samples in this repository, stored in the 
 
 ### What this work shows
 
-- Pairwise comparison: two samples of the same text, listened to in full, with one picked as better.
-- Rubric with 4 criteria and 1–5 anchors used as the listening framework, keeping naturalness, pronunciation, audio quality, and contextual fit separate instead of one overall impression.
-- Written rationale for each decision, so another reviewer can check the reason against the audio.
+- Pairwise comparison: two samples of the same text, listened to in full, with a written conclusion for each pair.
+- Rubric with 4 criteria and anchors at 1, 3, and 5 used as the listening framework, keeping naturalness, pronunciation, audio quality, and contextual appropriateness separate instead of one overall impression.
+- Written notes for each pair, so another reviewer can check what I heard against the audio.
 - Stated limit: the public samples are in English, while my paid evaluation work is in Indonesian (see Limitations).
 
 <details open>
